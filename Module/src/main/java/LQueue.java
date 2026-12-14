@@ -17,7 +17,6 @@ public class LQueue {
         if (is_empty()){
             front = new Node(str, null);
         } else {
-
             end = new Node(str, end);
         }
     }
@@ -28,7 +27,6 @@ public class LQueue {
             throw new IndexOutOfBoundsException("Unable to dequeue because the array is empty!");
         } else {
             String top = front.value();
-            String newTop;
             if (end == null){
                 front = null;
             } else {
